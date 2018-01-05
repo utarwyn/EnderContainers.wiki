@@ -10,7 +10,7 @@ Happy configuring! 😜
 >
 
 **⚠️ ALL PERMISSIONS HAVE TO BEGIN BY `endercontainers.` TO WORK!**\
-Exemple: `endercontainers.cmd.enderchest.2`
+Exemple: `endercontainers.cmd.enderchest.2`\
 **⚠️ MANY PERMISSIONS WILL BE CHANGED IN THE NEXT UPDATE! BE CAREFUL!**
 
 ***
