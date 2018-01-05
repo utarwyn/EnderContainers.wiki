@@ -35,5 +35,5 @@ Exemple: `endercontainers.cmd.enderchest.2`\
 | Permission | Description |
 | ---------  | ----------- |
 | `slots.row%number%` | Unlock **%number%** rows in all chests inventories |
-| `slot%slot%.row%number%` | Unlock **%number%** rows for the chest %slot% |
+| `slot%slot%.row%number%` | Unlock **%number%** rows for the chest **%slot%** |
 | `open.%slot%` | Permission to open the chest at the slot number **%slot%** |
