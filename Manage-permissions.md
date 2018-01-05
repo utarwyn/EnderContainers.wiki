@@ -34,6 +34,8 @@ Exemple: `endercontainers.cmd.enderchest.2`\
 
 | Permission | Description |
 | ---------  | ----------- |
-| `slots.row%number%` | Unlock **%number%** rows in all chests inventories. If you do not apply this permission, players have by default 3 rows like a normal chest in **all chests**. |
-| `slot%slot%.row%number%` | Unlock **%number%** rows for the chest **%slot%**.  If you do not apply this permission, players have by default 3 rows like a normal chest. |
 | `open.%slot%` | Permission to open the chest at the slot number **%slot%** |
+| `slots.row%number%` | Set **%number%** rows in all chests inventories. **[x]** |
+| `slot%slot%.row%number%` | Set **%number%** rows for the chest **%slot%**. **[x]** |
+
+**[x]** : If you do not apply this permission, players have by default 3 rows like a normal chest. **%number%** can be a number between 1 and 6 rows and it replaces the default number of rows.
