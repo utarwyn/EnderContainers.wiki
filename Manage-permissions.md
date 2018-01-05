@@ -6,7 +6,7 @@ Happy configuring! 😜
 ### Introduction
 
 >
-> **You have all permissions described above if you are *OP* on the server!**
+> **You have all permissions described below if you are *OP* on the server!**
 >
 
 **⚠️ ALL PERMISSIONS HAVE TO BEGIN BY `endercontainers.` TO WORK!**\
