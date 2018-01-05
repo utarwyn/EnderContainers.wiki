@@ -35,3 +35,5 @@ Exemple: `endercontainers.cmd.enderchest.2`
 | ---------  | ----------- |
 | `slots.row%number%` |  |
 | `slot%slot%.row%number%` |  |
+
+**Page under redaction!**
