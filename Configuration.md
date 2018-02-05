@@ -46,3 +46,5 @@ You have also all details for each configuration key.
 | ----------------  | ----------- | ------------- |
 | `others.blockNametag` | Appears a formatted title above enderchests | false |
 | `others.updateChecker` | Check for updates? | true |
+| `others.useExperimentalSavingSystem` | Use an optimized saving system (don't save all items data) | false |
+| `others.globalSound` | Use a global sound when a player open an enderchest | true |
