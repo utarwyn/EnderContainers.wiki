@@ -1,1 +1,1 @@
-##### [[ Home ](https://github.com/utarwyn/EnderContainers/wiki)]  [[ Usage ](https://github.com/utarwyn/EnderContainers/wiki/Usage)]  [[ Permissions ](https://github.com/utarwyn/EnderContainers/wiki/Manage-Permissions)]
+EnderContainers - Wiki
