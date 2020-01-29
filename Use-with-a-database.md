@@ -1,7 +1,8 @@
 The plugin can save player enderchests and backups to a database if needed.\
 In order to activate this storage, you have to edit your `config.yml` file.
 
-> The plugin only supports **MySQL** databases for now. Do you need additional support? Open an issue!
+> The plugin only supports **MySQL** databases for now.\
+> Do you need additional support? Open an issue!
 
 ## 1. Configure the connection to your database server
 Open your [config.yml](https://github.com/utarwyn/EnderContainers/blob/master/src/main/resources/config.yml) file and find the section called `mysql`. Edit options as described below.
@@ -18,7 +19,7 @@ Open your [config.yml](https://github.com/utarwyn/EnderContainers/blob/master/sr
 
 
 ## 2. Secure the connection with SSL!
-By default the plugin opens the connection without using SSL. But you should use encrypted connections to your database server because its way more secure. To do so, you have to do a little bit more of configuration (less than 10 minutes).
+By default the plugin opens the connection without using SSL. But you should use encrypted connections to your database server because its much more secure. To do so, you have to do a little bit more of configuration (less than 10 minutes).
 
 > ℹ️ If you are using **MySQL 8+**, steps 1 and 2 are automatically done at the startup. So you just have to get certificate and key files from the data folder.
 > ⚠️ The plugin only supports **PKCS12** keystore type.
@@ -32,7 +33,7 @@ By default the plugin opens the connection without using SSL. But you should use
    For example to generate a keystore for the client certificate with the password *"changeit"*:\
    `openssl pkcs12 -export -in client-cert.pem -inkey client-key.pem -passout pass:changeit -out client-keystore.p12`
 
-   And if your are using a custom trusted CA, you need to generate its keystore too:\
+   And if your are using a custom CA, you need to generate its keystore too:\
    `openssl pkcs12 -export -in ca.pem -inkey ca-key.pem -passout pass:changeit -out ca-keystore.p12`
 
 4. Configure the plugin to use these keystores:
@@ -45,6 +46,7 @@ mysql:
     enabled: true
     keystore_file: '/home/path/to/client-keystore.p12'
     keystore_password: 'changeit'
+    # if your are using a custom CA:
     ca_keystore_file: '/home/path/to/ca-keystore.p12'
     ca_keystore_password: 'changeit'
 ```
