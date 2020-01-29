@@ -1,50 +1,35 @@
-This page explains you how to configure the plugin easily.\
-You have also all details for each configuration key.
+The plugin works out-of-the-box. But you can change its configuration by editing the `config.yml` file in the data folder. This page summarizes all options and what you can do with these.
 
->
-> **An example of the config file can be found here:**
+> ℹ️ You can follow the link to go to the original config file **(it contains the default values)**:
 > [config.yml](https://github.com/utarwyn/EnderContainers/blob/master/src/main/resources/config.yml)
->
 
-### Global configuration
+### General configuration
 
-| Configuration key | Description | Default value |
-| ----------------  | ----------- | ------------- |
-| `enabled` | If you want to enable or disable the plugin | true |
-| `debug` | **ADVANCED** Only when you want to have more details for debugging | false |
-| `locale` | Used to determine which locale file the plugin will use in the *locales/* folder | `en` |
-| `disabledWorlds` | A list of worlds in which the plugin will be disabled | `example` |
+| Key | Description |
+| --- | ----------- |
+| debug | activate debug logs used to find bugs or performance issues |
+| locale | determine which default locale have to be used |
+| disabledWorlds | list of worlds in which the plugin will be disabled |
 
-### Chests configuration
+### Enderchests configuration
+All these options are in the `enderchests` section.
 
-| Configuration key | Description | Default value |
-| ----------------  | ----------- | ------------- |
-| `enderchests.max` | Maximum of enderchests players could unlock | `27` |
-| `enderchests.default` | Number of chests that players have by default without permission | `1` |
-| `enderchests.onlyShowAccessible` | Hide or not all inaccessible enderchests in the chests' list menu | false |
-| `enderchests.useVanillaEnderchest` | Use the vanilla enderchest for the first slot in the list menu. | true |
+| Key | Description |
+| --- | ----------- |
+| max | max amount of enderchests your players may unlock |
+| default | amount of enderchests your players will have by default |
+| onlyShowAccessible | hide the blocked enderchests in the chests' list |
+| useVanillaEnderchest | use the vanilla enderchest as the first enderchest |
 
 ### MySQL configuration
-
-> You have to change this section only if you want to use MySQL to store data.
-
-| Configuration key | Description | Default value |
-| ----------------  | ----------- | ------------- |
-| `mysql.enabled` | Enable MySQL for storing data | false |
-| `mysql.host` | Host of your MySQL server | `localhost` |
-| `mysql.port` | Port of your MySQL server | `3306` |
-| `mysql.user` | Username for accessing database | `root` |
-| `mysql.password` | Password for accessing database | *empty* |
-| `mysql.database` | Name of the database where plugin data will be stored | `example` |
-| `mysql.tablePrefix` | Prefix used before plugin tables to differentiate them | `ec_` |
+> ➡️ Find more info on [this Wiki page](https://github.com/utarwyn/EnderContainers/wiki/Use-with-a-database).
 
 ### Miscellaneous configuration
+All these options are in the `others` section.
 
-> You can change what you want in this category, all options are optionals.
-
-| Configuration key | Description | Default value |
-| ----------------  | ----------- | ------------- |
-| `others.blockNametag` | Appears a formatted title above enderchests | false |
-| `others.updateChecker` | Check for updates? | true |
-| `others.useExperimentalSavingSystem` | Use an optimized saving system (don't save all items data) | false |
-| `others.globalSound` | Use a global sound when a player opens/closes an enderchest | true |
+| Key | Description |
+| --- | ----------- |
+| blockNametag | show a formatted hologram above enderchest blocks |
+| updateChecker | automatically check for updates |
+| useExperimentalSavingSystem | use an experimental and unstable saving system |
+| globalSound | play a global sound when a player opens/closes an enderchest |
