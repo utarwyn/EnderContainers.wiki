@@ -2,14 +2,18 @@
 
 #### Installation
 
-[Getting started](https://github.com/utarwyn/EnderContainers/wiki/Getting-started)  
-[Configuration](https://github.com/utarwyn/EnderContainers/wiki/Configuration)  
-[Use with a database](https://github.com/utarwyn/EnderContainers/wiki/Use-with-a-database)  
+* [Configuration](https://github.com/utarwyn/EnderContainers/wiki/Configuration)
+* [Use with a database](https://github.com/utarwyn/EnderContainers/wiki/Use-with-a-database)
+
+###### Further installation
+
+* [External integrations](https://github.com/utarwyn/EnderContainers/wiki/Integrations)
 
 ###### Upgrade guides
-No guide for the moment.
+
+> No guide for the moment.
 
 #### Commands
 
-[Main commands](https://github.com/utarwyn/EnderContainers/wiki)\
-[Permissions](https://github.com/utarwyn/EnderContainers/wiki/Manage-permissions)
+* [Commands and Permissions](https://github.com/utarwyn/EnderContainers/wiki/Commands)
+* [Chests Permissions](https://github.com/utarwyn/EnderContainers/wiki/Chests-Permissions)
