@@ -4,9 +4,10 @@ The permission to make a vault accessible to a player is **`endercontainers.open
 You can also define the amount of unlocked chests by default through the configuration key `enderchests.default` 
  of the plugin (default is 1).
 
-:arrow_right: To make the chest #3 available, add the permission **endercontainers.open.3** to the player. It will result in this:
+:warning: Chests numbering starts at 0 in the permission system.\
+:arrow_right: So, to make the chest #3 available, add the permission **endercontainers.open.2** to the player. It will result in this:
 
-> TODO add an image
+![Chest #3 unlocked](https://i.imgur.com/jzrXeia.png)
 
 ***
 
@@ -18,9 +19,9 @@ You can modify chests size by adding/removing lines to them. Default is 3 lines.
 
 The permission to change the size of all chests of a player is **`endercontainers.slots.row[number]`**.
 
-:arrow_right: To put 5 lines in all chests of a player, add the permission **endercontainers.slots.row5** to it. It will result in this:
+:arrow_right: To put 5 rows in all chests of a player, add the permission **endercontainers.slots.row5** to it. It will result in this:
 
-> TODO add an image
+![Unlock 5 rows in all chests](https://i.imgur.com/VfHmobA.png)
 
 ***
 
@@ -29,6 +30,7 @@ The permission to change the size of all chests of a player is **`endercontainer
 The permission to change the size of one chest of a player is **`endercontainers.slots[slot].row[number]`**.\
 This permission have same requirements and can be overwritten by the above one which is more generic.
 
-:arrow_right: To put 4 lines in the chest #8 of a player, add the permission **endercontainers.slot4.row8** to it. It will result in this:
+:warning: Chests numbering starts at 0 in the permission system.\
+:arrow_right: To put 4 rows in the chest #8 of a player, add the permission **endercontainers.slot7.row4** to it. It will result in this:
 
-> TODO add an image
+![Unlock 4 rows in the chest #8](https://i.imgur.com/XWrGquK.png)
