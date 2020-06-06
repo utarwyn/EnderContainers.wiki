@@ -13,7 +13,7 @@
 
 > No guide for the moment.
 
-#### Commands
+#### Commands & Permissions
 
 * [Commands and Permissions](https://github.com/utarwyn/EnderContainers/wiki/Commands)
 * [Chests Permissions](https://github.com/utarwyn/EnderContainers/wiki/Chests-Permissions)
