@@ -11,7 +11,7 @@
 
 ###### Upgrade guides
 
-> No guide for the moment.
+* [From 2.1.0 to 2.2.0](https://github.com/utarwyn/EnderContainers/wiki/From-2.1.0-to-2.2.0)
 
 #### Commands & Permissions
 
