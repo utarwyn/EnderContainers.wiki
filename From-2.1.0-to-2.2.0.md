@@ -17,7 +17,7 @@ The key **commands.unknown** is no longer used.
 
 > ℹ️ Need more details? See the new default language file here: *soon*.
 
-### Configuration file
+## Configuration file
 
 * Configuration key **enabled** has been removed.
 * Both configuration keys **enderchests.max** and **enderchests.default** now got no maximum.
@@ -25,7 +25,7 @@ The key **commands.unknown** is no longer used.
 
 > ℹ️ Need more details? See the new default configuration file here: *soon*.
 
-### Other things
+## Other things
 
 * Integration with **Citizens** has been removed. Need it? Open an issue!
 * Support of PlotSquared 3-4 has been removed too.
