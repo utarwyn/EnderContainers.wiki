@@ -27,6 +27,7 @@ The key **commands.unknown** is no longer used.
 
 ## Other things
 
+* The size of the final Jar file has been slightly reduced.
 * Integration with **Citizens** has been removed. Need it? Open an issue!
 * Support of PlotSquared 3-4 has been removed too.
 * A lot of improvements has been done to the integrations! See how to use them [here](https://github.com/utarwyn/EnderContainers/wiki/Integrations).
