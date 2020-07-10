@@ -15,5 +15,5 @@
 
 #### Commands & Permissions
 
-* [Commands and Permissions](https://github.com/utarwyn/EnderContainers/wiki/Commands)
+* [Commands and Permissions](https://github.com/utarwyn/EnderContainers/wiki/Manage-permissions)
 * [Chests Permissions](https://github.com/utarwyn/EnderContainers/wiki/Chests-Permissions)
