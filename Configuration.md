@@ -1,7 +1,7 @@
 The plugin works out-of-the-box. But you can change its configuration by editing the `config.yml` file in the data folder. This page summarizes all options and what you can do with these.
 
 > ℹ️ You can follow the link to go to the original config file **(it contains the default values)**:
-> [config.yml](https://github.com/utarwyn/EnderContainers/blob/master/src/main/resources/config.yml)
+> [config.yml](https://github.com/utarwyn/EnderContainers/blob/master/plugin/src/main/resources/config.yml)
 
 ### General configuration
 
