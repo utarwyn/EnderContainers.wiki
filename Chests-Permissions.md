@@ -27,7 +27,7 @@ The permission to change the size of all chests of a player is **`endercontainer
 
 ### Unlock a row in one player chest
 
-The permission to change the size of one chest of a player is **`endercontainers.slots[slot].row[number]`**.\
+The permission to change the size of one chest of a player is **`endercontainers.slot[slot].row[number]`**.\
 This permission have same requirements and can be overwritten by the above one which is more generic.
 
 :warning: Chests numbering starts at 0 in the permission system.\
