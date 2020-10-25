@@ -5,6 +5,7 @@
 | ---------- | ----------- | ---------- |
 | **/enderchest** ; **/ec** | Access all containers of your own enderchest | `cmd.enderchests` |
 | **/enderchest [num]** ; **/ec [num]** | Access to a specific enderchest with **/ec [number]** | `cmd.enderchest.[number]` |
+| **/ecp help** | Display all available commands of the plugin | - |
 | **/ecp open \<player\> [num]** | Access another player's containers as admin | `openchests` |
 | **/ecp backups** | Display all created backups | `backups.view` |
 | **/ecp backup info \<name\>** | Show detailed information about a backup | `backups.info` |
