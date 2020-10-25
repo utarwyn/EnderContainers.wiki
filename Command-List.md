@@ -10,7 +10,7 @@
 | **/ecp backups** | Display all created backups | `backups.view` |
 | **/ecp backup info \<name\>** | Show detailed information about a backup | `backups.info` |
 | **/ecp backup create \<name\>** | Create a backup with current data of players | `backups.create` |
-| **/ecp backup apply \<name\>** | Replace **ALL CURRENT DATA** by a backup | `backups.apply` |
+| **/ecp backup load \<name\>** | Replace **ALL CURRENT DATA** by a backup | `backups.apply` |
 | **/ecp backup remove \<name\>** | Remove a backup by its name | `backups.remove` |
 | **/ecp update** | Check if a new stable release is available | `update` |
 | **/ecp reload** | Reload configuration of the plugin | `reload` |
