@@ -7,7 +7,7 @@
 | **/enderchest [num]** ; **/ec [num]** | Access to a specific enderchest with **/ec [number]** | `cmd.enderchest.[number]` |
 | **/ecp help** | Display all available commands of the plugin | - |
 | **/ecp open \<player\> [num]** | Access another player's containers as admin | `openchests` |
-| **/ecp backups** | Display all created backups | `backups.view` |
+| **/ecp backup list** | Display all created backups | `backups.view` |
 | **/ecp backup info \<name\>** | Show detailed information about a backup | `backups.info` |
 | **/ecp backup create \<name\>** | Create a backup with current data of players | `backups.create` |
 | **/ecp backup load \<name\>** | Replace **ALL CURRENT DATA** by a backup | `backups.apply` |
