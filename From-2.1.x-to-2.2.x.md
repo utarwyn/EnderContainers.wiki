@@ -1,4 +1,4 @@
-**2.2.0** is a minor technical update. It brings a lot of improvements to the plugin and some features. But this version does not break your installation and the migration should not be too rough for you. **If you have a problem during the migration, contact @utarwyn or open an issue!**
+**2.2.x** is a minor technical update. It brings a lot of improvements to the plugin and some features. But this version does not break your installation and the migration should not be too rough for you. **If you have a problem during the migration, contact @utarwyn or open an issue!**
 
 This version supports **Bukkit/Spigot/Paper 1.8 to 1.16**.\
 ⚠️ I strongly advise you to backup your players' data before using this new version! An error or bug can happen at every time!
