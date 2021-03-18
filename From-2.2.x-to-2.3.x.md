@@ -1,4 +1,4 @@
-**2.3.0** is a major feature update. It brings a lot of customization to your enderchests and inventories.
+**2.3.x** is a major feature update. It brings a lot of customization to your enderchests and inventories.
 
 This version supports Bukkit/Spigot/Paper 1.8 to 1.16.\
 :warning: I strongly advise you to backup your players' data before using this new version! An error or bug can happen at every time!
