@@ -1,11 +1,25 @@
 ## Supported plugins (sorted alphabetically):
 
+* [ChestSort (v9.5+)](#chestsort)
 * [EssentialsX](#essentialsx)
 * [Factions (v1, v2)](#factions)
 * [PlotSquared (v5)](#plotsquared)
 * [WorldGuard (v6, v7)](#worldguard)
 
 :arrow_right: If you want that **EnderContainers** supports other plugins/tools, let us know in the issue section!
+
+
+***
+
+
+### ChestSort
+
+Supported versions: **9.5+**\
+Download the plugin: [Follow this link](https://www.spigotmc.org/resources/chestsort-api.59773/)\
+Author: *mfnalex*
+
+This integration enables item sorting in all your enderchests like regular chests.\
+Check ChestSort configuration to modify that behavior. [More info here](https://github.com/JEFF-Media-GbR/Spigot-ChestSort/blob/a54e4e3f4274b898d88134d053691b44e674f77e/src/main/resources/config.yml#L237)
 
 
 ***
