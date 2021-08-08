@@ -10,5 +10,6 @@ This version supports Bukkit/Spigot/Paper 1.8 to 1.17.\
 ## Configuration file
 
 * Configuration key **others.useExperimentalSavingSystem** has been removed.
+* Configuration key **enderchests.numberingEnderchests** has been added and defaults to `false`.
 
 > ℹ️ Need more details? See the new default configuration file here: *soon*.
