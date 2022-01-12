@@ -2,7 +2,7 @@
 
 * [ChestSort (v9.5+)](#chestsort)
 * [EssentialsX](#essentialsx)
-* [Factions (v1, v2)](#factions)
+* [Factions (v1, v2, FactionsUUID)](#factions)
 * [PlotSquared (v5)](#plotsquared)
 * [WorldGuard (v6, v7)](#worldguard)
 
@@ -42,7 +42,7 @@ this behavior by adding the command in **EssentialsX** through the config
 
 ### Factions
 
-Supported versions: **1+ and 2+**
+Supported versions: **1+, 2+ and [FactionsUUID](https://www.spigotmc.org/resources/factionsuuid.1035/)**
 
 This integration protects enderchests from being used by unexpected players in a Faction zone.\
 Basically it prevents enemies of a faction to open enderchests in all of its zones.
