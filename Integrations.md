@@ -78,4 +78,4 @@ This integration protects enderchests from being used in protected zones.
 So you can't use chest, if:
 
 * you are not an operator **AND**
-* you can't interact on the zone: flag **INTERACT** or **USE** is denied.
+* you can't interact on the zone: flag **chest-access** is denied (or a parent like **interact** and **use**).
